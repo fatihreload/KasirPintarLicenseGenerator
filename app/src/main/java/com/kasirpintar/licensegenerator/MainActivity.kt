@@ -209,11 +209,16 @@ class MainActivity : AppCompatActivity() {
         text = value; textSize = 14f; setTextColor(0xFF243B53.toInt())
         setPadding(0, dp(8), 0, dp(6))
     }
-    private fun edit(hintText: String) = EditText(this).apply {
-        hint = hintText; textSize = 14f; singleLine = true
-        setPadding(dp(12), 0, dp(12), 0)
-        setBackgroundColor(0xFFFFFFFF.toInt())
-    }
+    
+private fun edit(hintText: String) = EditText(this).apply {
+    hint = hintText
+    textSize = 14f
+    isSingleLine = true
+
+    setPadding(dp(12), 0, dp(12), 0)
+    setBackgroundColor(0xFFFFFFFF.toInt())
+}
+
     private fun button(value: String) = Button(this).apply {
         text = value; isAllCaps = false
         setTextColor(0xFFFFFFFF.toInt())
