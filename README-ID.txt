@@ -44,3 +44,11 @@ CATATAN
 Aplikasi ini adalah project sumber. Build APK belum diverifikasi pada perangkat
 Android Studio pengguna. Lakukan uji dengan ID perangkat uji dan pastikan kode
 diterima oleh versi Kasir Pintar yang memakai public key pasangan PEM ini.
+
+ICON APLIKASI
+- Ikon launcher sudah dipasang pada AndroidManifest.xml.
+- File ikon tersedia untuk kepadatan layar mdpi, hdpi, xhdpi, xxhdpi, dan xxxhdpi.
+- Untuk mengganti ikon, ganti file ic_launcher.png dan ic_launcher_round.png pada folder mipmap masing-masing.
+
+PERBAIKAN BUILD
+- Properti EditText singleLine telah diperbaiki menjadi isSingleLine.
